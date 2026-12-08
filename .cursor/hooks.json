@@ -3,17 +3,17 @@
   "hooks": {
     "afterFileEdit": [
       {
-        "command": "npx --yes --prefer-offline @grum-os/cli hook after-file-edit"
+        "command": "node /Users/sshadmand/repos/grum-app/cli/dist/grum.mjs hook after-file-edit"
       }
     ],
     "stop": [
       {
-        "command": "npx --yes --prefer-offline @grum-os/cli hook stop"
+        "command": "node /Users/sshadmand/repos/grum-app/cli/dist/grum.mjs hook stop"
       }
     ],
     "beforeShellExecution": [
       {
-        "command": "npx --yes --prefer-offline @grum-os/cli hook before-shell"
+        "command": "node /Users/sshadmand/repos/grum-app/cli/dist/grum.mjs hook before-shell"
       }
     ]
   }

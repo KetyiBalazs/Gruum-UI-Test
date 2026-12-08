@@ -1,11 +1,9 @@
 {
   "mcpServers": {
     "grum": {
-      "command": "npx",
+      "command": "node",
       "args": [
-        "--yes",
-        "--prefer-online",
-        "@grum-os/cli@latest",
+        "/Users/sshadmand/repos/grum-app/cli/dist/grum.mjs",
         "mcp"
       ]
     }

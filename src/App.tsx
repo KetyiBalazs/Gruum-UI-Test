@@ -124,7 +124,7 @@ export default function App() {
       <header className="nav">
         <div className="shell nav__inner">
           <a className="nav__logo" href="#top">
-            Example
+            Fake Demo
           </a>
           <nav className="nav__links" aria-label="Primary">
             <a href="/floating-qa">Floating QA</a>
@@ -132,6 +132,13 @@ export default function App() {
             <a href="#controls">Controls</a>
             <a href="#industries">Industries</a>
             <a href="#contact">Get in touch</a>
+            <a
+              href="https://github.com/KetyiBalazs/Gruum-UI-Test"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
           </nav>
           <Button size="small" onClick={() => document.getElementById("contact")?.scrollIntoView()}>
             Talk to sales
@@ -521,6 +528,14 @@ export default function App() {
           <p className="footer__copy">
             Fictive institutional OS. Built from the Example Project component library.
           </p>
+          <a
+            className="footer__link"
+            href="https://github.com/KetyiBalazs/Gruum-UI-Test"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
         </div>
       </footer>
     </div>

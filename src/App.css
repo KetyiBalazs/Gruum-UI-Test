@@ -301,6 +301,11 @@
   color: var(--color-text-secondary);
 }
 
+.footer__link {
+  color: var(--color-text-primary);
+  font-weight: 500;
+}
+
 @media (max-width: 860px) {
   .nav__links {
     display: none;
